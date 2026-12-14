@@ -33,6 +33,7 @@ Foco em integração de funcionalidades, organização de informações e evolu�
 
 | Projeto | Descrição | Tecnologias |
 | :--- | :--- | :--- |
+| [Glove Browser](https://github.com/TheuZCoder/Glove-Browser) · [pré-lançamento v0.1.0](https://github.com/TheuZCoder/Glove-Browser/releases/tag/v0.1.0) | Navegador desktop experimental com suspensão de abas inativas | Electron, React, TypeScript |
 | [curriculum](https://github.com/TheuZCoder/curriculum) | Currículo interativo | React, Vite |
 | [ProjGestor](https://github.com/TheuZCoder/ProjGestor) | Projeto acadêmico de gestão de estoque e fornecedores | PHP, PostgreSQL |
 | [Delphi](https://github.com/TheuZCoder/Delphi) | Estudos e práticas em desenvolvimento Delphi | Delphi |
